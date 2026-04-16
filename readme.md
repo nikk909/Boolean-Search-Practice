@@ -16,6 +16,8 @@ This is only a simple practice attempt and does not include operator precedence 
 
 This is a command-line project.
 
+Please put your own `.txt`, `.md`, or `.csv` files into your source folder at `~/docs` before running the script.
+
 Example Run:
 
 ```bash
